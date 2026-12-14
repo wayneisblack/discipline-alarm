@@ -28,6 +28,7 @@ jobs:
           test -d android
           test -d backend
           test -f backend/pom.xml
+          echo "Project structure verified!"
 
       - name: Make Maven wrapper executable
         run: chmod +x backend/mvnw
